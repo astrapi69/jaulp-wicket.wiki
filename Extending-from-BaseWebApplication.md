@@ -15,6 +15,7 @@ The next callback method that is called right after onBeforeApplicationConfigura
 Overwrite this callback method to set all configuration that should be set in both modes.
 
 The next callback method that is called right after onGlobalSettings depends on in which mode the application runs.
+
 If the application is running on development mode the callback method onDevelopmentModeSettings is called. 
 Overwrite this callback method to set configuration for the development.
 
