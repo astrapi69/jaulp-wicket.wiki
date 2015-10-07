@@ -4,6 +4,9 @@ The OnlineUsers class provides methods like if a specific user is online or how 
 
 Here an example:
 `
+public class WicketApplication extends WebApplication
+{
+        ...
 
 	/**
 	 * Adds the user online.
@@ -148,4 +151,6 @@ Here an example:
 			LOGGER.info("The user '" + user + "' session is unbound. Session id:" + sessionId);
 		}
 	}
+        ...
+}
 `
