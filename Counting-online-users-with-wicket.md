@@ -3,8 +3,7 @@ The OnlineUsers class can track the users that are online in the application. It
 The OnlineUsers class provides methods like if a specific user is online or how many users are online.
 
 Here an example:
-'
-/**
+`/**
  * Application object for your web application. If you want to run this application without
  * deploying, run the ApplicationJettyRunner class.
  * 
@@ -157,5 +156,4 @@ public class WicketApplication extends WebApplication
 		}
 	}
         ...
-}
-`
+}`
