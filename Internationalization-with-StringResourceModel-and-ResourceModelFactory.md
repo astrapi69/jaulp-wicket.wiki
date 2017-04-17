@@ -1,4 +1,4 @@
-In this page we are going to see how to internationalize Strings with StringResourceModel, ResourceBundleKey and ResourceModelFactory in Apache Wicket.
+In this page we are going to see how to internationalize Strings with StringResourceModel, ResourceBundleKey and ResourceModelFactory in Apache Wicket. The benefit of using this class is when migrating from wicket version 6* to version 7*.
 
 The factory class ResourceModelFactory provides several factory methods that creates IModel<String> object that can be further used for Internationalization of string objects.
 
