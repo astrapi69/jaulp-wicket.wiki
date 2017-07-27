@@ -8,5 +8,5 @@ If you want to add this behavior to your page you can to this with the following
 add(JavascriptAppenderBehavior.builder().id("xy").javascript("alert('foo bar');").build());
 ```
 
-this will add the given javascript code to your page and show a javascript alert dialog with content 'foo bar'.
+this will add the given javascript code with the id 'xy' to your page and show a javascript alert dialog with content 'foo bar'.
 
