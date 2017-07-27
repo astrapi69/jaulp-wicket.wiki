@@ -2,3 +2,11 @@ In several situations when you develop with wicket you need to integrate some ja
 
 # How to use it
 
+If you want to add this behavior to your page you can to this with the following examle:
+
+```
+add(JavascriptAppenderBehavior.builder().id("xy").javascript("alert('foo bar');").build());
+```
+
+this will add the given javascript code to your page and show a javascript alert dialog with content 'foo bar'.
+
